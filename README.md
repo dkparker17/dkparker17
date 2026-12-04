@@ -14,8 +14,8 @@ I'm a software developer who builds and supports production systems: finding wha
 
 ### 🧰 Tech I Work With
 
-**Languages:** C# · VB.NET · SQL · Python · Java · JavaScript · HTML/CSS
-**Data & tools:** SQL Server · SQLite · pandas · Streamlit · Git/GitHub · pytest
+**Languages:** C++ · C# · VB.NET · SQL · Python · Java · JavaScript · HTML/CSS
+**Data & tools:** SQL Server · SQLite · pandas · Streamlit · Git/GitHub · pytest · Claude
 **Domain:** government revenue systems · healthcare operations · Epic
 
 ### 📜 Learning Right Now
